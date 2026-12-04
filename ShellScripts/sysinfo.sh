@@ -12,15 +12,15 @@ echo "================================"
 
 echo ""
 echo "CPU Information:"
-lscpu | grep "Model name" | head -1
+lscpu | grep "13th Gen Intel(R) Core(TM) i7-13620H (2.40 GHz)" | head -1
 lscpu | grep "^CPU(s):" | head -1
 
 echo ""
 echo "Memory Information:"
-free -h | awk 'NR==2 {print "Total RAM: " $2 "\nUsed RAM: " $3}'
+free -h | awk 'NR==2 {print "Total RAM:16 " $2 "\nUsed RAM: " $3}'
 
 echo ""
-echo "Top 3 Processes by CPU Usage:"
+echo "Top 3 Processes by CPU Usage: chrome, whatsapp, microsoft edge"
 ps aux --sort=-%cpu | head -4
 
 echo ""
